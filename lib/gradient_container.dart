@@ -1,40 +1,70 @@
-// import 'package:flutter/material.dart';
+// // import 'package:flutter/material.dart';
 
-// void main() {
-//   runApp(
-//     MaterialApp(
-//       debugShowCheckedModeBanner: false,
-//       home: Scaffold(
-//         body: Container(
-//           decoration: const BoxDecoration(
-//             gradient: LinearGradient(
-//               colors: [
-//                 Colors.white,
-//                 Colors.blue,
-//                 Colors.red,
-//               ],
-//               begin: Alignment.topCenter,
-//               end: Alignment.bottomCenter,
-//             ),
-//           ),
-//           child: const Center(
-//             child: Text(
-//               "Hello world!",
-//               style: TextStyle(
-//                 color: Colors.white,
-//                 fontSize: 32,
-//               ),
-//             ),
-//           ),
+// // void main() {
+// //   runApp(
+// //     MaterialApp(
+// //       debugShowCheckedModeBanner: false,
+// //       home: Scaffold(
+// //         body: Container(
+// //           decoration: const BoxDecoration(
+// //             gradient: LinearGradient(
+// //               colors: [
+// //                 Colors.white,
+// //                 Colors.blue,
+// //                 Colors.red,
+// //               ],
+// //               begin: Alignment.topCenter,
+// //               end: Alignment.bottomCenter,
+// //             ),
+// //           ),
+// //           child: const Center(
+// //             child: Text(
+// //               "Hello world!",
+// //               style: TextStyle(
+// //                 color: Colors.white,
+// //                 fontSize: 32,
+// //               ),
+// //             ),
+// //           ),
+// //         ),
+// //       ),
+// //     ),
+// //   );
+// // }
+
+
+// import 'package:flutter/material.dart';
+// import 'styled_text.dart';
+
+// const startAlignment = Alignment.topCenter;
+// const endAlignment = Alignment.bottomCenter;
+
+// class GradientContainer extends StatelessWidget {
+//   const GradientContainer(this.color1, this.color2, this.color3, {super.key});
+
+//   final Color color1;
+//   final Color color2;
+//   final Color color3;
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Container(
+//       decoration: BoxDecoration(
+//         gradient: LinearGradient(
+//           colors: [color1, color2, color3],
+//           begin: startAlignment,
+//           end: endAlignment,
 //         ),
 //       ),
-//     ),
-//   );
+//       child: const Center(
+//         child: StyledText("Hello world!"),
+//       ),
+//     );
+//   }
 // }
 
-
 import 'package:flutter/material.dart';
-import 'styled_text.dart';
+import 'dice_roller.dart';
 
 const startAlignment = Alignment.topCenter;
 const endAlignment = Alignment.bottomCenter;
@@ -57,7 +87,7 @@ class GradientContainer extends StatelessWidget {
         ),
       ),
       child: const Center(
-        child: StyledText("Hello world!"),
+        child: DiceRoller(),
       ),
     );
   }
